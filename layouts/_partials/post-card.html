@@ -1,0 +1,14 @@
+{{/* A blog post teaser. Called with a page. */}}
+<article class="post-card">
+  {{ with .Resources.GetMatch "cover.*" }}
+  <a class="post-card__img" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+  </a>
+  {{ end }}
+  <div class="post-card__body">
+    <p class="card__num"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ .Description }}</p>
+    <p><a class="more" href="{{ .RelPermalink }}">Read the article</a></p>
+  </div>
+</article>

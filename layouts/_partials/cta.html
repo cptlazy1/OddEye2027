@@ -1,0 +1,11 @@
+{{/* Closing call to action. Text comes from the homepage front matter. */}}
+{{ $cta := site.Home.Params.cta }}
+<section class="cta">
+  <div class="wrap cta__inner">
+    <div>
+      <h2>{{ $cta.heading }}</h2>
+      <p>{{ $cta.text }}</p>
+    </div>
+    <a class="btn btn--light" href="{{ "contact/" | relURL }}">Talk to us</a>
+  </div>
+</section>

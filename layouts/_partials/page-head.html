@@ -1,0 +1,9 @@
+{{/* Title block used at the top of every inner page. */}}
+<header class="page-head">
+  <div class="wrap">
+    {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="page-head__sub">{{ . }}</p>{{ end }}
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>

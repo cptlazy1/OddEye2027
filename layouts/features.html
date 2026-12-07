@@ -1,0 +1,27 @@
+{{/* Features page. The list comes from the front matter of content/features.md. */}}
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+
+<section class="section section--flush">
+  <div class="wrap feature-list">
+    {{ range $i, $f := .Params.features }}
+    <article class="feature">
+      <div class="feature__head">
+        <p class="card__num">{{ printf "%02d" (add $i 1) }}</p>
+        <h2>{{ $f.title }}</h2>
+      </div>
+      <div class="feature__body">
+        {{ with $f.text }}<p>{{ . }}</p>{{ end }}
+        {{ with $f.points }}
+        <ul class="ticks">
+          {{ range . }}<li>{{ . | markdownify }}</li>{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</section>
+
+{{ partial "cta.html" . }}
+{{ end }}

@@ -1,0 +1,14 @@
+{{/* Testimonials page. Entries come from data/testimonials.yaml. */}}
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+
+<section class="section section--flush">
+  <div class="wrap quotes quotes--page">
+    {{ range hugo.Data.testimonials }}
+      {{ partial "testimonial.html" . }}
+    {{ end }}
+  </div>
+</section>
+
+{{ partial "cta.html" . }}
+{{ end }}

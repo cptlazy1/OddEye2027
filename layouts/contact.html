@@ -1,0 +1,43 @@
+{{/* Contact page. Details come from [params] in hugo.toml. */}}
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+
+<section class="section section--flush">
+  <div class="wrap contact">
+    <div class="contact__details">
+      <h2>Contact information</h2>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></dd>
+        <dt>Phone</dt>
+        <dd><a href="tel:{{ site.Params.phone }}">{{ site.Params.phone }}</a></dd>
+        {{ range site.Params.offices }}
+        <dt>{{ .city }} office</dt>
+        <dd><a href="{{ .map }}" rel="noopener">{{ .address }}</a></dd>
+        {{ end }}
+        <dt>Social</dt>
+        <dd class="contact__social">
+          {{ range site.Params.social }}<a href="{{ .url }}" rel="noopener">{{ .name }}</a>{{ end }}
+        </dd>
+      </dl>
+    </div>
+
+    <div class="contact__panel">
+      {{ with site.Params.contactFormAction }}
+      <h2>Send us a message</h2>
+      <form class="form" action="{{ . }}" method="post">
+        <label>Your name <input type="text" name="name" autocomplete="name" required></label>
+        <label>Your email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Subject <input type="text" name="subject"></label>
+        <label>Message <textarea name="message" rows="6" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      {{ else }}
+      <h2>Write to us</h2>
+      <p>Tell us what you run today and where you want it to be. We answer every message.</p>
+      <a class="btn" href="mailto:{{ site.Params.email }}">Email {{ site.Params.email }}</a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

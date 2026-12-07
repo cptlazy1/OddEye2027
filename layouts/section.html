@@ -1,0 +1,14 @@
+{{/* List template, used by the blog index. */}}
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+
+<section class="section section--flush">
+  <div class="wrap post-list">
+    {{ range .RegularPages.ByDate.Reverse }}
+      {{ partial "post-card.html" . }}
+    {{ end }}
+  </div>
+</section>
+
+{{ partial "cta.html" . }}
+{{ end }}

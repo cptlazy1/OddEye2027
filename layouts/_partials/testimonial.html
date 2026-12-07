@@ -1,0 +1,20 @@
+{{/* One testimonial card. Called with an entry from data/testimonials.yaml. */}}
+{{ $initials := "" }}
+{{ range split .name " " }}{{ $initials = print $initials (substr . 0 1) }}{{ end }}
+<figure class="quote">
+  <blockquote>
+    {{ range split (trim .quote "\n") "\n" }}
+    <p>{{ . }}</p>
+    {{ end }}
+  </blockquote>
+  <figcaption class="quote__by">
+    <span class="quote__avatar" aria-hidden="true">{{ $initials }}</span>
+    <span class="quote__who">
+      <strong>{{ .name }}</strong>
+      <span>{{ .role }}{{ with .company }}, {{ . }}{{ end }}</span>
+      {{ with .linkedin }}
+      <a class="quote__link" href="{{ . }}" rel="noopener">LinkedIn<span class="visually-hidden"> profile of {{ $.name }}</span></a>
+      {{ end }}
+    </span>
+  </figcaption>
+</figure>

@@ -1,0 +1,39 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div>
+      {{ partial "wordmark.html" . }}
+      <p class="site-footer__tagline">{{ site.Params.tagline }}.</p>
+    </div>
+
+    <div>
+      <h2 class="site-footer__title">Offices</h2>
+      {{ range site.Params.offices }}
+      <p><a href="{{ .map }}" rel="noopener">{{ .address }}</a></p>
+      {{ end }}
+    </div>
+
+    <div>
+      <h2 class="site-footer__title">Contact</h2>
+      <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+      <p><a href="tel:{{ site.Params.phone }}">{{ site.Params.phone }}</a></p>
+    </div>
+
+    <div>
+      <h2 class="site-footer__title">Follow</h2>
+      <ul class="site-footer__list">
+        {{ range site.Params.social }}
+        <li><a href="{{ .url }}" rel="noopener">{{ .name }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__bottom">
+    <p>© {{ site.Title }}, since {{ site.Params.since }}</p>
+    <ul>
+      {{ range site.Menus.footer }}
+      <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</footer>

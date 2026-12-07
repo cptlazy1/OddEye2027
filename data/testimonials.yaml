@@ -1,0 +1,33 @@
+# Customer testimonials.
+#
+# To add one, copy a block below and change the text. The first three are
+# shown on the homepage; all of them are shown on the Testimonials page.
+# Each line of "quote" becomes its own paragraph.
+
+- name: Richard Copeland
+  role: CEO
+  company: Leaseweb USA, Inc.
+  linkedin: https://www.linkedin.com/in/richardcopeland/
+  quote: |
+    I highly recommend OddEye as an exceptionally reliable partner and a team of deeply knowledgeable tech experts.
+    Whatever the challenge, OddEye simply knows how to solve problems. Their sharp technical insight, responsiveness, and ability to cut straight through complex issues make them an invaluable asset to any project.
+    For the past decade, they have been our go-to point of contact with several enterprise customers, consistently delivering exceptional service. I recommend them without hesitation.
+
+- name: Lior Kesos
+  role: CTO
+  company: Hossted
+  linkedin: https://www.linkedin.com/in/liorkesos/
+  quote: |
+    I highly recommend Ara Sadoyan for his exceptional consulting and diagnostic expertise across Apache Cassandra, Hadoop, Elasticsearch, Linux and Big-Data environments.
+    He have an extraordinary ability to rapidly pinpoint root-cause bottlenecks, uncover hidden architectural issues, and provide clear, strategic guidance.
+    In the past 3 years he has demonstrated extraordinary ability... I recommend him without hesitation.
+
+- name: Lea Ghobril
+  role: Senior Sales Manager
+  company: Leaseweb
+  linkedin: https://www.linkedin.com/in/lea-ghobril-8939a5aa/
+  quote: |
+    It is a pleasure to recommend OddEye, a truly dependable partner backed by a team of brilliant technical minds.
+    Time and again, OddEye has proven they know how to tackle tough challenges head-on and get results.
+    Their deep curiosity, sharp analytical instincts, and practical approach turn complex obstacles into straightforward solutions.
+    Trustworthy, responsive, and remarkably sharp, OddEye is the kind of team you want in your corner. I give them my highest recommendation.
