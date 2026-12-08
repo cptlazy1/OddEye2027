@@ -307,10 +307,11 @@ img { max-width: 100%; height: auto; display: block; }
 .page-head__sub { margin: 0.75rem 0 0; font-size: clamp(1.25rem, 2.2vw, 1.625rem); color: var(--muted); line-height: 1.3; }
 .page-head .lead { margin-top: 1.5rem; }
 
-.cover { width: 100%; max-width: 30rem; border-radius: var(--radius); margin-bottom: 2.5rem; }
+/* .cover { width: 100%; max-width: 30rem; border-radius: var(--radius); margin-bottom: 2.5rem; } */
+.cover { width: 100%; max-width: 70rem; border-radius: var(--radius); margin-bottom: 5rem; }
 
 /* Long-form text coming from Markdown */
-.prose { max-width: 44rem; padding-bottom: var(--section); }
+.prose { max-width: 70rem; padding-bottom: var(--section); }
 .prose h2 { font-size: clamp(1.5rem, 2.6vw, 1.875rem); margin: 2.5em 0 0.75em; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { margin: 2em 0 0.5em; }
@@ -391,4 +392,271 @@ img { max-width: 100%; height: auto; display: block; }
   html { scroll-behavior: auto; }
   .monitor__pulse polyline { animation: none; stroke-dashoffset: 0; }
   .btn { transition: none; }
+}
+
+
+/* Code blocks */
+.prose pre {
+    background: #f6f8fa;
+    color: #1f2328;
+    border: 1px solid #d1d9e0;
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    font-family: var(--mono);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    tab-size: 4;
+}
+
+/* Code inside blocks */
+.prose pre code {
+    background: transparent;
+    color: inherit;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    white-space: pre;
+}
+
+/* Inline code */
+.prose :not(pre) > code {
+    background: #eff1f3;
+    color: #cf222e;
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    font-family: var(--mono);
+    font-size: 0.88em;
+}
+
+/* Syntax highlighting — GitHub Light */
+
+/* Comments */
+.prose .hljs-comment,
+.prose .hljs-quote,
+.prose .token.comment,
+.prose .token.prolog {
+    color: #59636e;
+    font-style: italic;
+}
+
+/* Keywords */
+.prose .hljs-keyword,
+.prose .hljs-selector-tag,
+.prose .token.keyword {
+    color: #cf222e;
+}
+
+/* Strings */
+.prose .hljs-string,
+.prose .hljs-doctag,
+.prose .token.string {
+    color: #0a3069;
+}
+
+/* Numbers and constants */
+.prose .hljs-number,
+.prose .hljs-literal,
+.prose .token.number,
+.prose .token.boolean {
+    color: #0550ae;
+}
+
+/* Functions */
+.prose .hljs-title,
+.prose .hljs-title.function_,
+.prose .token.function {
+    color: #8250df;
+}
+
+/* Types and classes */
+.prose .hljs-type,
+.prose .hljs-title.class_,
+.prose .token.class-name {
+    color: #953800;
+}
+
+/* Variables and attributes */
+.prose .hljs-variable,
+.prose .hljs-attr,
+.prose .hljs-attribute,
+.prose .token.property,
+.prose .token.attr-name {
+    color: #0550ae;
+}
+
+/* Built-in functions */
+.prose .hljs-built_in,
+.prose .token.builtin {
+    color: #6639ba;
+}
+
+/* Operators and punctuation */
+.prose .hljs-operator,
+.prose .hljs-punctuation,
+.prose .token.operator,
+.prose .token.punctuation {
+    color: #1f2328;
+}
+
+/* Additions and deletions */
+.prose .hljs-addition,
+.prose .token.inserted {
+    color: #116329;
+    background: #dafbe1;
+}
+
+.prose .hljs-deletion,
+.prose .token.deleted {
+    color: #a40e26;
+    background: #ffebe9;
+}
+
+
+/* Force light code block background */
+.prose pre,
+.prose pre code {
+    background: #f6f8fa !important;
+    color: #1f2328;
+    border: 0;
+}
+
+/* Highlight.js syntax colors */
+.prose pre .hljs-comment,
+.prose pre .hljs-quote {
+    color: #6e7781 !important;
+    font-style: italic;
+}
+
+.prose pre .hljs-keyword,
+.prose pre .hljs-selector-tag {
+    color: #cf222e !important;
+}
+
+.prose pre .hljs-string,
+.prose pre .hljs-doctag {
+    color: #0a3069 !important;
+}
+
+.prose pre .hljs-number,
+.prose pre .hljs-literal {
+    color: #0550ae !important;
+}
+
+.prose pre .hljs-title,
+.prose pre .hljs-title.function_ {
+    color: #8250df !important;
+}
+
+.prose pre .hljs-type,
+.prose pre .hljs-title.class_ {
+    color: #953800 !important;
+}
+
+.prose pre .hljs-built_in {
+    color: #6639ba !important;
+}
+
+.prose pre .hljs-attr,
+.prose pre .hljs-attribute,
+.prose pre .hljs-variable {
+    color: #0550ae !important;
+}
+
+.prose pre .hljs-operator,
+.prose pre .hljs-punctuation {
+    color: #1f2328 !important;
+}
+
+/* Code block container */
+.prose pre {
+    border: 1px solid #d1d9e0 !important;
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+    overflow-x: auto;
+}
+
+
+/* Darker, more readable syntax highlighting */
+.prose pre .hljs-comment,
+.prose pre .hljs-quote {
+    color: #57606a !important;
+    font-style: italic;
+}
+
+.prose pre .hljs-keyword,
+.prose pre .hljs-selector-tag {
+    color: #b31d28 !important;
+}
+
+.prose pre .hljs-string,
+.prose pre .hljs-doctag {
+    color: #032f62 !important;
+}
+
+.prose pre .hljs-number,
+.prose pre .hljs-literal {
+    color: #044289 !important;
+}
+
+.prose pre .hljs-title,
+.prose pre .hljs-title.function_ {
+    color: #6639ba !important;
+}
+
+.prose pre .hljs-type,
+.prose pre .hljs-title.class_ {
+    color: #953800 !important;
+}
+
+.prose pre .hljs-built_in {
+    color: #553098 !important;
+}
+
+.prose pre .hljs-attr,
+.prose pre .hljs-attribute,
+.prose pre .hljs-variable {
+    color: #0349a6 !important;
+}
+
+.prose pre .hljs-operator,
+.prose pre .hljs-punctuation {
+    color: #24292f !important;
+}
+
+
+/* Override inline syntax highlighting colors */
+.prose pre span[style*="color"] {
+    color: #24292f !important;
+}
+
+/* Cyan: keywords, types and identifiers */
+.prose pre span[style*="#66d9ef"] {
+    color: #0550ae !important;
+}
+
+/* Pink: operators and punctuation */
+.prose pre span[style*="#f92672"] {
+    color: #b31d28 !important;
+}
+
+/* Yellow: strings */
+.prose pre span[style*="#e6db74"] {
+    color: #558800 !important;
+}
+
+/* Green: comments or other syntax */
+.prose pre span[style*="#a6e22e"] {
+    color: #116329 !important;
+}
+
+/* Orange: numbers and constants */
+.prose pre span[style*="#fd971f"] {
+    color: #953800 !important;
+}
+
+/* Purple: functions and special identifiers */
+.prose pre span[style*="#ae81ff"] {
+    color: #6639ba !important;
 }
