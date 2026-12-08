@@ -21,11 +21,6 @@ enableRobotsTXT = true
     city = "Tallinn"
     address = "Narva mnt 5, 10117 Tallinn, Estonia"
     map = "https://www.google.com/maps/place/Narva+maantee+5,+10117+Tallinn,+Estonia/"
-  [[params.offices]]
-    city = "Yerevan"
-    address = "Hakob Hakobyan st 5, 2154 Yerevan, Armenia"
-    map = "https://www.google.com/maps/place/5+Hakob+Hakobyan+St,+Yerevan+0033,+Armenia/"
-
   [[params.social]]
     name = "LinkedIn"
     url = "https://www.linkedin.com/company/oddeye/"
@@ -35,12 +30,6 @@ enableRobotsTXT = true
   [[params.social]]
     name = "Twitter"
     url = "https://twitter.com/OddEyeCO"
-  [[params.social]]
-    name = "Facebook"
-    url = "https://www.facebook.com/OddEye.co/"
-  [[params.social]]
-    name = "Vimeo"
-    url = "https://vimeo.com/channels/1381194"
 
 # Top navigation. "weight" sets the order.
 [[menus.main]]

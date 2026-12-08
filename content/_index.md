@@ -24,7 +24,7 @@ services:
     text: "With our DevOps services you will get a clear roadmap that outlines your goals and timelines.We’ll help you integrate DevOps automation into your environment and improve your team productivity as a whole. Our end-to-end DevOps services are designed to deliver quality software faster."
   - short: "Monitoring"
     title: "24/7/365 Human monitoring with 15 minutes response time"
-    text: "We offer reliable 24/7 Human Monitoring service with guaranteed 10 minutes response time. With our service you can be sure that any problem which may affect your service will be noticed and escalated in maximum 10 minutes. So you are sure that someone is watching your systems and taking care of it 24/7/365."
+    text: "We offer reliable 24/7 Human Monitoring service with guaranteed 15 minutes response time. With our service you can be sure that any problem which may affect your service will be noticed and escalated in maximum 10 minutes. So you are sure that someone is watching your systems and taking care of it 24/7/365."
   - short: "Hadoop"
     title: "Managed Hadoop ecosystem for your big data needs"
     text: "As machine learning and big data projects are critical for your organisation’s growth, it’s best to concentrate on what matters most, namely your business objectives, rather than the complexity of building and maintaining a technical infrastructure. Enjoy a fully managed Hadoop cluster for your projects, designed by OddEye and operated by our partner Claranet. Save time and money, while taking advantage of our cutting-edge ecosystem."
