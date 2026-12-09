@@ -21,7 +21,9 @@
       </div>
       <svg class="monitor__pulse" viewBox="0 0 400 90" preserveAspectRatio="none">
         <polyline points="0,55 70,55 88,55 100,30 112,72 124,12 138,80 150,55 230,55 246,55 258,36 270,68 282,22 296,76 308,55 400,55" />
+<!--        <polyline points="0,65 80,65 98,65 110,40 122,82 134,22 148,90 160,65 240,65 256,65 268,46 280,78 292,32 306,86 318,65 410,65" />-->
       </svg>
+
       <ul class="monitor__rows">
         {{ range .Params.services }}
         <li><span class="dot"></span><span>{{ .short }}</span><span class="monitor__tag">managed</span></li>

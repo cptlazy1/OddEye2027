@@ -4,14 +4,29 @@
 # shown on the homepage; all of them are shown on the Testimonials page.
 # Each line of "quote" becomes its own paragraph.
 
-- name: Richard Copeland
-  role: CEO
-  company: Leaseweb USA, Inc.
-  linkedin: https://www.linkedin.com/in/richardcopeland/
+- name: Vahram Martirosyan
+  role: CEO & Founder
+  company: Zangi
+  linkedin: https://www.linkedin.com/in/vahram-martirosyan-a4a2b821/
   quote: |
-    I highly recommend OddEye as an exceptionally reliable partner and a team of deeply knowledgeable tech experts.
-    Whatever the challenge, OddEye simply knows how to solve problems. Their sharp technical insight, responsiveness, and ability to cut straight through complex issues make them an invaluable asset to any project.
-    For the past decade, they have been our go-to point of contact with several enterprise customers, consistently delivering exceptional service. I recommend them without hesitation.
+    I recommend them without hesitation.
+    For years, they have been our trusted partner in managing complex hybrid infrastructure, consistently delivering high-quality work. 
+
+- name: Lasse Schou Holbøll
+  role: Founder
+  company: Mouseflow
+  linkedin: https://www.linkedin.com/in/lschou/
+  quote: |
+    I wouldn't hesitate for a second to work with OddEye again—or recommend them to anyone.
+    Throughout a decade of working together, OddEye architected and operated our complex, multi-petabyte infrastructure across multiple data centers, consistently delivering top-tier reliability.  
+
+- name: Eitan Vesely
+  role: Co-Founder & CEO
+  company: Presenso
+  linkedin: https://www.linkedin.com/in/eitan-vesely/
+  quote: |
+    They have my highest recommendation.
+    For nearly five years, Ara designed and managed complex Azure infrastructure supporting deep learning, big data, and search engines, consistently delivering exceptional results. 
 
 - name: Lior Kesos
   role: CTO
@@ -21,6 +36,15 @@
     I highly recommend Ara Sadoyan for his exceptional consulting and diagnostic expertise across Apache Cassandra, Hadoop, Elasticsearch, Linux and Big-Data environments.
     He have an extraordinary ability to rapidly pinpoint root-cause bottlenecks, uncover hidden architectural issues, and provide clear, strategic guidance.
     In the past 3 years he has demonstrated extraordinary ability... I recommend him without hesitation.
+
+- name: Richard Copeland
+  role: CEO
+  company: Leaseweb USA, Inc.
+  linkedin: https://www.linkedin.com/in/richardcopeland/
+  quote: |
+    I highly recommend OddEye as an exceptionally reliable partner and a team of deeply knowledgeable tech experts.
+    Whatever the challenge, OddEye simply knows how to solve problems. Their sharp technical insight, responsiveness, and ability to cut straight through complex issues make them an invaluable asset to any project.
+    For the past decade, they have been our go-to point of contact with several enterprise customers, consistently delivering exceptional service. I recommend them without hesitation.
 
 - name: Lea Ghobril
   role: Senior Sales Manager
