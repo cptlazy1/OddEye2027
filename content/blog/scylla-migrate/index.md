@@ -114,7 +114,7 @@ This procedure is needed as the nodes have changed their IDs, but the Raft datab
 Even after performing Phantom nodes removal, described above, yor cluster may, most probably will, keep old nodes in Raft. 
 So manual removal is required.
 
-During this period tour cluster will be rolling restarted and put in a **RECOVERY** mode.  
+During this period your cluster will be rolling restarted and put in a **RECOVERY** mode.  
 
 ### Procedure
 1. Perform the following query on every alive node in the cluster, using e.g. cqlsh:
