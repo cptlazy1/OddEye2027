@@ -47,7 +47,7 @@ Here's how it went down:
 This is one to one copy solution, so source and destination clusters must have the same amount of nodes and identical configuration . 
 - **Install destination cluster.** Use the Scylla official documentation to install a brand-new cluster.
 - **Configuration.** The most crucial is the cluster name parameter. Make sure that source and destination clusters have same name in config file. 
-- **Stop The destination.** Shutdown all nodes in destination cluster and delete **ALL** data directories. 
+- **Stop the destination.** Shutdown all nodes in destination cluster and delete **ALL** data directories. 
 
 ### 1. Full rsync copy
 I started with a one-to-one `rsync` of all Scylla data from the source cluster to the destination cluster. 
@@ -56,9 +56,9 @@ Importantly, the source cluster stayed online and continued serving applications
 Here the exact `rsync` command that I have used. Assuming we need to migrate 3 nodes. 
 
 ```shell
-On source node1: rsync -val --exclude 'commitlog/*' /var/lib/scylla/* destinationsrv1:/var/lib/sylla
-On source node2: rsync -val --exclude 'commitlog/*' /var/lib/scylla/* destinationsrv2:/var/lib/sylla
-On source node3: rsync -val --exclude 'commitlog/*' /var/lib/scylla/* destinationsrv3:/var/lib/sylla
+On source node1: rsync -val --exclude 'commitlog/*' /var/lib/scylla/* destinationsrv1:/var/lib/scylla
+On source node2: rsync -val --exclude 'commitlog/*' /var/lib/scylla/* destinationsrv2:/var/lib/scylla
+On source node3: rsync -val --exclude 'commitlog/*' /var/lib/scylla/* destinationsrv3:/var/lib/scylla
 ```
 
 ### 2. Incremental rsync runs
