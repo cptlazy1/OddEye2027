@@ -111,7 +111,7 @@ On success, nothing should be printed on stdout.
 
 ## **Manual recovery and Raft reset.**
 This procedure is needed as the nodes have changed their IDs, but the Raft database is not  cleared. 
-Even after performing Phantom nodes removal, described above, yor cluster may, most probably will, keep old nodes in Raft. 
+Even after performing Phantom nodes removal, described above, your cluster may, most probably will, keep old nodes in Raft. 
 So manual removal is required.
 
 During this period your cluster will be rolling restarted and put in a **RECOVERY** mode.  
@@ -172,7 +172,7 @@ But in constrained environments, sometimes you need to think outside the box.
 For me, the "brain transplant" worked — three times in fact, with consistent results.
 
 It's one of those migration war stories worth sharing. 
-If you're ever stuck without traditional migration paths,maybe this story gives you a bit of inspiration (and courage) to try something unconventional.
+If you're ever stuck without traditional migration paths, maybe this story gives you a bit of inspiration (and courage) to try something unconventional.
 
 ---
 

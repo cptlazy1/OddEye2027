@@ -5,13 +5,13 @@ locale = "en"
 title = "OddEye"
 disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
+enableGitInfo = true
 
 [params]
   tagline = "Managed infrastructure in a heartbeat"
   description = "OddEye runs your Hadoop, Cassandra, OpenSearch and Kafka infrastructure for you: set up, monitored and maintained around the clock, on bare metal, cloud or hybrid."
   since = 2006
-  email = "support@oddeye.co"
-  phone = "+37493585491"
+  email = "hello@oddeye.co"
 
   # Paste a form endpoint here (for example from Formspree or Basin) to show
   # a contact form on the Contact page. Leave empty to show an email button.
@@ -25,11 +25,8 @@ enableRobotsTXT = true
     name = "LinkedIn"
     url = "https://www.linkedin.com/company/oddeye/"
   [[params.social]]
-    name = "GitHub"
-    url = "https://github.com/oddeyeco"
-  [[params.social]]
-    name = "Twitter"
-    url = "https://twitter.com/OddEyeCO"
+    name = "Our open source work"
+    url = "https://aralez.rs"
 
 # Top navigation. "weight" sets the order.
 [[menus.main]]

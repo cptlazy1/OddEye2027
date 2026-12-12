@@ -5,7 +5,7 @@
   <div class="wrap hero__grid">
     <div class="hero__copy">
       <p class="eyebrow">{{ $hero.eyebrow }}</p>
-      <h1>{{ $hero.heading_start }} <span class="split-underline">{{ $hero.heading_accent }}</span></h1>
+      <h1>{{ $hero.heading_start }}<br><span class="split-underline">{{ $hero.heading_accent }}</span></h1>
       <p class="lead">{{ $hero.lead }}</p>
       <p class="hero__note">{{ $hero.note }}</p>
       <div class="hero__actions">
@@ -68,13 +68,14 @@
     <header class="section__head">
       <p class="eyebrow">Why OddEye</p>
       <h2>All the benefits of your own infrastructure, without running it yourself</h2>
+      <p class="lead">A small senior team that decides and fixes, instead of a large team that schedules meetings.</p>
     </header>
     <div class="reasons">
       {{ range .Params.reasons }}
       <div class="reason">
         <span class="eyes"><i></i><i></i></span>
         <h3>{{ .title }}</h3>
-        <p>{{ .text }}</p>
+        {{ with .text }}<p>{{ . }}</p>{{ end }}
       </div>
       {{ end }}
     </div>

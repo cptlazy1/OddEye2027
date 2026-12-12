@@ -17,7 +17,7 @@ the `public/` folder.
 
 | What | Where |
 | --- | --- |
-| Site name, menu, email, phone, addresses, social links | `hugo.toml` |
+| Site name, menu, email, addresses, social links | `hugo.toml` |
 | Homepage text (hero, numbers, services, reasons) | `content/_index.md` |
 | Other pages | `content/*.md` |
 | Blog posts | `content/blog/<post-name>/index.md` |

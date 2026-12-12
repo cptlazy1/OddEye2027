@@ -1,29 +1,27 @@
 ---
 title: "Features"
-description: "What you get with OddEye managed infrastructure: fixed pricing, a 99.99% uptime commitment and monitoring around the clock."
+description: "What you get with OddEye managed infrastructure: fixed pricing, 99.99% uptime on fault-tolerant setups and monitoring around the clock."
 lead: "What you get when OddEye runs your infrastructure."
 layout: features
 
 features:
-  - title: "Cost effective"
+  - title: "Predictable"
     points:
       - "Flexibility, high availability, no maintenance labor costs"
       - "Fixed pricing, no surprises"
-      - "No additional backup costs"
-      - "No additional API calls"
-      - "No additional network ingress or egress cost"
-  - title: "We commit to 99.99% uptime"
+  - title: "99.99% uptime on fault-tolerant setups"
     points:
+      - "We design your setup without single points of failure. Where a single point of failure stays, we tell you upfront what that means for uptime."
       - "Automatic detection and handling of common service problems"
       - "Both automatic and configurable backups"
       - "Customizable monitoring with prebuilt Grafana dashboards or ready-to-go integration with external services"
       - "Minimal to no downtime upgrades"
-  - title: "Defend with 24x7x365 monitoring"
+  - title: "Watched 24x7x365, patched on schedule"
     points:
-      - "**Detect breaches faster with cyber hunting.** Add proactive monitoring and threat management to your environment around the clock, using leading technology and advanced analytics to actively search for threats."
-      - "**Remediate breaches immediately with pre-approved actions.** Once a breach is detected, we can respond immediately to mitigate the threat."
-      - "**Dramatically reduce the risk of data loss by minimizing the breach window.** The active security approach minimizes a threat’s most precious resource: time in your environment."
-      - "**Deploy in multicloud environments.** Support on the world’s leading clouds, including AWS, Microsoft Azure, VMware and Google Cloud Platform."
+      - "A person watches your systems day and night. When something goes wrong, an engineer is on it within 15 minutes."
+      - "Every alert is checked by someone who knows your setup, not just forwarded to you."
+      - "Planned patching and security updates. We keep operating systems and databases up to date, on a schedule agreed with you."
+      - "Wherever you run: bare metal, AWS, Microsoft Azure, Google Cloud, or a mix."
   - title: "Close to customers"
-    text: "We use all kinds of methods to find out how customers are experiencing our products and services. Surveys, feedback by e-mail, social, not to mention what you’re telling us face to face, all help us see things from your perspective. And by doing that, we get a better picture of your experience, which helps us focus on making it better and better."
+    text: "You talk to the engineers who run your systems, by email or on a call, not to a ticket queue. After every incident you get a short written report: what happened, what we did, and how we prevent it next time."
 ---

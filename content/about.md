@@ -4,9 +4,9 @@ description: "OddEye has been a bridge between people and technology since 2006.
 lead: "OddEye began with an idea focused on quality. That idea sparked another: to be a bridge between people and technology."
 ---
 
-From that idea grew the understanding that industry-leading quality and talented people can build great software. But without a vision or means to get there, true value can be difficult to achieve.
+From that idea grew the understanding that industry-leading quality and talented people can run reliable infrastructure. But without a vision or means to get there, true value can be difficult to achieve.
 
-Everyone has their own story to tell, their own journey to take, and their own path to get there. At OddEye, we’ve been making the path easier for 15+ years. Our experts remove the common obstacles to getting from point A to point B. A smoother road. An engine to accelerate. A bridge between people and technology. A pathway to what’s possible, for more than 350 projects.
+Everyone has their own story to tell, their own journey to take, and their own path to get there. At OddEye, we’ve been making the path easier since 2006. Our experts remove the common obstacles to getting from point A to point B. A smoother road. An engine to accelerate. A bridge between people and technology. A pathway to what’s possible, for more than 350 projects.
 
 ## Mission and vision
 
@@ -18,15 +18,14 @@ Everyone has their own story to tell, their own journey to take, and their own p
 
 - Our team doesn’t stop until the job is done right
 - Our goal is to become an extension of your team
-- Dedicated account teams to serve you better
+- You talk directly to the senior engineers who run your systems
 - 24/7/365 monitoring with minutes of response time
-- Over 15 years servicing mission-critical architectures
-- Over 15 years in big data and petabyte-scale clusters
-- We cover multiple technologies for you (IT, phones, security and digital)
+- Servicing mission-critical architectures since 2006
+- Big data and petabyte-scale clusters since 2006
 
 ## Fully managed servers
 
-With our managed services, the management is completely handled by our technicians: updates, maintenance and monitoring the status of the server. If you have any problem you just have to open a ticket and it will be solved.
+With our managed services, the management is completely handled by our technicians: updates, maintenance and monitoring the status of the server. If you have any problem, just contact us.
 
 This does not mean that you can’t customize the server according to your needs. A dedicated server gives you total freedom, allowing you to install all the software needed for your site. Only in this case, instead of having to deal with the installation yourself, our technicians will take care of it.
 
@@ -35,5 +34,3 @@ If you’d rather spend time on your business than on IT, we’re on hand to pro
 As a business grows, the information that business gathers also grows: customer details, sales, financial data and HR information. Businesses reach a stage where large amounts of data must be stored and multiple staff need access to it. Data needs to be stored in one place, for accessibility and security.
 
 The fully managed server solutions we offer cater for all types of business, regardless of size. Server setup, licensing and administration, alongside server security, ongoing maintenance, backups and tech support, are provided. However basic or complex your server requirements are, we can provide fully managed servers and practical solutions.
-
-What’s your story? [Let us help you get there]({{< relref "contact.md" >}}).

@@ -3,14 +3,14 @@ title: "Managed infrastructure in a heartbeat"
 
 hero:
   eyebrow: "Managed infrastructure · since 2006"
-  heading_start: "Managed infrastructure in a"
-  heading_accent: "heartbeat"
-  lead: "Take the infrastructure management load off your IT staff and your budget. You get all the benefits of your own infrastructure without worrying about the setup, configuration, monitoring and maintenance, for a fraction of the price."
+  heading_start: "Forget about your infrastructure."
+  heading_accent: "Do your business."
+  lead: "We set up, monitor and maintain your servers around the clock, so your team can focus on your product. Costs stay optimal, never bloated."
   note: "Secure, scalable and highly available, on bare metal, cloud or hybrid."
 
 stats:
   - value: "99.99%"
-    label: "uptime commitment"
+    label: "uptime on fault-tolerant setups"
   - value: "24/7/365"
     label: "human monitoring"
   - value: "350+"
@@ -21,13 +21,13 @@ stats:
 services:
   - short: "DevOps"
     title: "Full DevOps services for cloud, hybrid and on premise"
-    text: "With our DevOps services you will get a clear roadmap that outlines your goals and timelines.We’ll help you integrate DevOps automation into your environment and improve your team productivity as a whole. Our end-to-end DevOps services are designed to deliver quality software faster."
+    text: "With our DevOps services you will get a clear roadmap that outlines your goals and timelines. We’ll help you integrate DevOps automation into your environment and improve your team productivity as a whole. Our end-to-end DevOps services are designed to deliver quality software faster."
   - short: "Monitoring"
-    title: "24/7/365 Human monitoring with 15 minutes response time"
-    text: "We offer reliable 24/7 Human Monitoring service with guaranteed 15 minutes response time. With our service you can be sure that any problem which may affect your service will be noticed and escalated in maximum 10 minutes. So you are sure that someone is watching your systems and taking care of it 24/7/365."
+    title: "24/7/365 human monitoring with a 15-minute response time"
+    text: "We offer reliable 24/7 human monitoring with a guaranteed 15-minute response time. Any problem that may affect your service is noticed and escalated within 15 minutes. Someone is always watching your systems and taking care of them, 24/7/365."
   - short: "Hadoop"
     title: "Managed Hadoop ecosystem for your big data needs"
-    text: "As machine learning and big data projects are critical for your organisation’s growth, it’s best to concentrate on what matters most, namely your business objectives, rather than the complexity of building and maintaining a technical infrastructure. Enjoy a fully managed Hadoop cluster for your projects, designed by OddEye and operated by our partner Claranet. Save time and money, while taking advantage of our cutting-edge ecosystem."
+    text: "As machine learning and big data projects are critical for your organisation’s growth, it’s best to concentrate on what matters most, namely your business objectives, rather than the complexity of building and maintaining a technical infrastructure. Enjoy a fully managed Hadoop cluster for your projects, designed and operated by OddEye. Save time and money, while taking advantage of our cutting-edge ecosystem."
   - short: "Cassandra"
     title: "Managed, fault-tolerant Apache Cassandra"
     text: "Apache Cassandra is a highly available, performant and scalable wide-column NoSQL database. It is a truly distributed database where individual nodes communicate with one another without referencing a master node, which improves scalability and fault tolerance. With OddEye, you get added management features and updates so that you can build a reliable database for all your business needs."
@@ -40,13 +40,12 @@ services:
 
 reasons:
   - title: "Fixed pricing, no surprises"
-    text: "No additional costs for backups, API calls, or network ingress and egress."
-  - title: "A 99.99% uptime commitment"
-    text: "Automatic detection and handling of common service problems, with minimal to no downtime upgrades."
+  - title: "99.99% uptime, by design"
+    text: "We build fault-tolerant setups with no single point of failure. If a node fails, your service keeps running while we fix it."
   - title: "Watched around the clock"
     text: "Proactive 24x7x365 monitoring, with prebuilt Grafana dashboards or integration with the tools you already use."
   - title: "An extension of your team"
-    text: "A dedicated account team that doesn’t stop until the job is done right."
+    text: "You talk directly to the senior engineers who run your systems."
 
 cta:
   heading: "What’s your story? Let us help you get there."

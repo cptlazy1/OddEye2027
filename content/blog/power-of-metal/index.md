@@ -46,7 +46,7 @@ and forget that most of these tools are still in use by the biggest players.
 
 We do not want to waste hundreds of man-hours and keep lots of people in a team to manage these servers. 
 We want to do this efficiently with a small team. So how to achieve that? We needed a reliable data center which provides good servers with reasonable prices in the US and Europe. 
-After some research, we choose to work with Leaseweb.
+After some research, we chose to work with Leaseweb.
 
 There is an important task for the local personnel of the data centers we’re working with: they should deliver servers with settings defined by us for KVM, 
 so we can have offline access to servers if things go wrong, and somehow we lose contact with OS over SSH. 

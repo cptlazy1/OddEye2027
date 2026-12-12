@@ -27,6 +27,8 @@ jobs:
           sudo dpkg -i ${{ runner.temp }}/hugo.deb
       - name: Check out the code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history, so Hugo can read each page's last change date
       - name: Set up Pages
         id: pages
         uses: actions/configure-pages@v5
