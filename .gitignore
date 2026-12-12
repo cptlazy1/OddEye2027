@@ -10,3 +10,4 @@ __pycache__/
 # Editor and tool settings that are specific to one computer
 .idea/
 .claude/
+ghdeploy.sh
