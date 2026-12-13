@@ -3,8 +3,8 @@ title: "Managed infrastructure in a heartbeat"
 
 hero:
   eyebrow: "Managed infrastructure · since 2006"
-  heading_start: "Forget about your infrastructure."
-  heading_accent: "Do your business."
+  heading_start: "Managed infrastructure in a"
+  heading_accent: "Heartbeat."
   lead: "We set up, monitor and maintain your servers around the clock, so your team can focus on your product. Costs stay optimal, never bloated."
   note: "Secure, scalable and highly available, on bare metal, cloud or hybrid."
 

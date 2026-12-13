@@ -17,9 +17,9 @@ Every incident is picked up by an engineer within 15 minutes. That holds at nigh
 
 There is no first-line helpdesk. The people who answer you are the people who fix the problem.
 
-## A small senior team
+## A senior team
 
-OddEye is a small team of senior engineers. We decide and fix, instead of scheduling meetings like a large team does.
+OddEye is a team of senior engineers. We decide and fix, instead of scheduling meetings like a large team does.
 
 ## Since 2006
 
@@ -27,7 +27,7 @@ We have been running Linux infrastructure for companies since 2006. In that time
 
 ## Petabyte-scale experience
 
-We run Hadoop, HBase, Cassandra, ScyllaDB, Kafka, Elasticsearch and OpenSearch at large scale. One public example, described on the Leaseweb blog, is Mouseflow: more than 500 servers, over 2 PB of HBase data and 50 billion Elasticsearch documents.
+We run Big-Data clusters at a large scale. Experienced with Hadoop Ecosystem, Ceph, ElasticSearch/OpenSearch and more . 
 
 ## Bare metal, cloud or hybrid
 
