@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{ $hero := .Params.hero }}
+{{ $isFR := eq site.Language.Lang "fr" }}
 
 <section class="hero">
   <div class="wrap hero__grid">
@@ -9,16 +10,16 @@
       <p class="lead">{{ $hero.lead }}</p>
       <p class="hero__note">{{ $hero.note }}</p>
       <div class="hero__actions">
-        <a class="btn" href="{{ "contact/" | relURL }}">Talk to us</a>
-        <a class="btn btn--ghost" href="{{ "why-oddeye/" | relURL }}">12 Reasons</a>
-        <a class="btn btn--ghost" href="#services">See what we manage</a>
+        <a class="btn" href="{{ "contact/" | relLangURL }}">{{ if $isFR }}Contactez-nous{{ else }}Talk to us{{ end }}</a>
+        <a class="btn btn--ghost" href="{{ "why-oddeye/" | relLangURL }}">{{ if $isFR }}12 raisons{{ else }}12 Reasons{{ end }}</a>
+        <a class="btn btn--ghost" href="#services">{{ if $isFR }}Découvrir nos services{{ else }}See what we manage{{ end }}</a>
       </div>
     </div>
 
     <div class="monitor" aria-hidden="true">
       <div class="monitor__bar">
         <span class="eyes"><i></i><i></i></span>
-        <span>oddeye / managed</span>
+        <span>oddeye / {{ if $isFR }}infogérance{{ else }}managed{{ end }}</span>
       </div>
       <svg class="monitor__pulse" viewBox="0 0 400 90" preserveAspectRatio="none">
         <polyline points="0,55 70,55 88,55 100,30 112,72 124,12 138,80 150,55 230,55 246,55 258,36 270,68 282,22 296,76 308,55 400,55" />
@@ -27,7 +28,7 @@
 
       <ul class="monitor__rows">
         {{ range .Params.services }}
-        <li><span class="dot"></span><span>{{ .short }}</span><span class="monitor__tag">managed</span></li>
+        <li><span class="dot"></span><span>{{ .short }}</span><span class="monitor__tag">{{ if $isFR }}infogéré{{ else }}managed{{ end }}</span></li>
         {{ end }}
       </ul>
     </div>
@@ -48,8 +49,8 @@
 <section class="section" id="services">
   <div class="wrap">
     <header class="section__head">
-      <p class="eyebrow">What we manage</p>
-      <h2>Your infrastructure, managed by people who have done it for years</h2>
+      <p class="eyebrow">{{ if $isFR }}Ce que nous gérons{{ else }}What we manage{{ end }}</p>
+      <h2>{{ if $isFR }}Votre infrastructure, gérée par des experts qui le font depuis des années{{ else }}Your infrastructure, managed by people who have done it for years{{ end }}</h2>
     </header>
     <div class="cards cards--two">
       {{ range $i, $s := .Params.services }}
@@ -66,9 +67,9 @@
 <section class="section section--night">
   <div class="wrap">
     <header class="section__head">
-      <p class="eyebrow">Why OddEye</p>
-      <h2>All the benefits of your own infrastructure, without running it yourself</h2>
-      <p class="lead">A small senior team that decides and fixes, instead of a large team that schedules meetings.</p>
+      <p class="eyebrow">{{ if $isFR }}Pourquoi OddEye{{ else }}Why OddEye{{ end }}</p>
+      <h2>{{ if $isFR }}Tous les avantages de votre propre infrastructure, sans avoir à l'exploiter vous-même{{ else }}All the benefits of your own infrastructure, without running it yourself{{ end }}</h2>
+      <p class="lead">{{ if $isFR }}Une petite équipe senior qui décide et agit, plutôt qu'une grande structure qui planifie des réunions.{{ else }}A small senior team that decides and fixes, instead of a large team that schedules meetings.{{ end }}</p>
     </header>
     <div class="reasons">
       {{ range .Params.reasons }}
@@ -80,8 +81,8 @@
       {{ end }}
     </div>
     <p class="section__more">
-      <a href="{{ "features/" | relURL }}">All features</a>
-      <a href="{{ "why-oddeye/" | relURL }}">Twelve reasons to go managed</a>
+      <a href="{{ "features/" | relLangURL }}">{{ if $isFR }}Toutes les fonctionnalités{{ else }}All features{{ end }}</a>
+      <a href="{{ "why-oddeye/" | relLangURL }}">{{ if $isFR }}Douze raisons de passer à l'infogérance{{ else }}Twelve reasons to go managed{{ end }}</a>
     </p>
   </div>
 </section>
@@ -90,8 +91,8 @@
 <section class="section section--tint" id="testimonials">
   <div class="wrap">
     <header class="section__head">
-      <p class="eyebrow">Testimonials</p>
-      <h2>What our customers say</h2>
+      <p class="eyebrow">{{ if $isFR }}Témoignages{{ else }}Testimonials{{ end }}</p>
+      <h2>{{ if $isFR }}Ce que disent nos clients{{ else }}What our customers say{{ end }}</h2>
     </header>
     <div class="quotes">
       {{ range first 3 . }}
@@ -99,7 +100,7 @@
       {{ end }}
     </div>
     {{ if gt (len .) 3 }}
-    <p class="section__more"><a href="{{ "testimonials/" | relURL }}">Read all testimonials</a></p>
+    <p class="section__more"><a href="{{ "testimonials/" | relLangURL }}">{{ if $isFR }}Lire tous les témoignages{{ else }}Read all testimonials{{ end }}</a></p>
     {{ end }}
   </div>
 </section>
@@ -110,8 +111,8 @@
 <section class="section">
   <div class="wrap">
     <header class="section__head">
-      <p class="eyebrow">From the blog</p>
-      <h2>Latest article</h2>
+      <p class="eyebrow">{{ if $isFR }}Sur le blog{{ else }}From the blog{{ end }}</p>
+      <h2>{{ if $isFR }}Dernier article{{ else }}Latest article{{ end }}</h2>
     </header>
     {{ range . }}
       {{ partial "post-card.html" . }}

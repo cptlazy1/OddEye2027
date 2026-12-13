@@ -1,11 +1,12 @@
 {{/* Closing call to action. Text comes from the homepage front matter. */}}
 {{ $cta := site.Home.Params.cta }}
+{{ $isFR := eq site.Language.Lang "fr" }}
 <section class="cta">
   <div class="wrap cta__inner">
     <div>
       <h2>{{ $cta.heading }}</h2>
       <p>{{ $cta.text }}</p>
     </div>
-    <a class="btn btn--light" href="{{ "contact/" | relURL }}">Talk to us</a>
+    <a class="btn btn--light" href="{{ "contact/" | relLangURL }}">{{ if $isFR }}Contactez-nous{{ else }}Talk to us{{ end }}</a>
   </div>
 </section>

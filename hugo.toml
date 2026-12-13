@@ -6,6 +6,7 @@ title = "OddEye"
 disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
 enableGitInfo = true
+defaultContentLanguage = 'en'
 
 [params]
   tagline = "Managed infrastructure in a heartbeat"
@@ -28,33 +29,85 @@ enableGitInfo = true
     name = "Our open source work"
     url = "https://aralez.rs"
 
-# Top navigation. "weight" sets the order.
-[[menus.main]]
-  name = "Features"
-  pageRef = "/features"
-  weight = 10
-[[menus.main]]
-  name = "Why OddEye"
-  pageRef = "/why-oddeye"
-  weight = 20
-[[menus.main]]
-  name = "Testimonials"
-  pageRef = "/testimonials"
-  weight = 30
-[[menus.main]]
-  name = "Blog"
-  pageRef = "/blog"
-  weight = 40
-[[menus.main]]
-  name = "About"
-  pageRef = "/about"
-  weight = 50
+[languages]
+  [languages.en]
+    contentDir = 'content/en'
+    locale = 'en-US'
+    label = 'English'
+    weight = 1
 
-[[menus.footer]]
-  name = "Terms & Conditions"
-  pageRef = "/terms-conditions"
-  weight = 10
-[[menus.footer]]
-  name = "Privacy Policy"
-  pageRef = "/privacy-policy"
-  weight = 20
+    [languages.en.params]
+      tagline = "Managed infrastructure in a heartbeat"
+      description = "OddEye runs your Hadoop, Cassandra, OpenSearch and Kafka infrastructure for you: set up, monitored and maintained around the clock, on bare metal, cloud or hybrid."
+      flag = '''<svg width="20" height="15" viewBox="0 0 60 30"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>'''
+
+    [[languages.en.menus.main]]
+      name = "Features"
+      pageRef = "/features"
+      weight = 10
+    [[languages.en.menus.main]]
+      name = "Why OddEye"
+      pageRef = "/why-oddeye"
+      weight = 20
+    [[languages.en.menus.main]]
+      name = "Testimonials"
+      pageRef = "/testimonials"
+      weight = 30
+    [[languages.en.menus.main]]
+      name = "Blog"
+      pageRef = "/blog"
+      weight = 40
+    [[languages.en.menus.main]]
+      name = "About"
+      pageRef = "/about"
+      weight = 50
+
+    [[languages.en.menus.footer]]
+      name = "Terms & Conditions"
+      pageRef = "/terms-conditions"
+      weight = 10
+    [[languages.en.menus.footer]]
+      name = "Privacy Policy"
+      pageRef = "/privacy-policy"
+      weight = 20
+
+  [languages.fr]
+    contentDir = 'content/fr'
+    locale = 'fr-FR'
+    label = 'Français'
+    weight = 2
+
+    [languages.fr.params]
+      tagline = "L'infrastructure gérée en un battement de cœur"
+      description = "OddEye gère vos infrastructures Hadoop, Cassandra, OpenSearch et Kafka : installation, surveillance et maintenance 24h/24 et 7j/7, sur bare metal, cloud ou hybride."
+      flag = '''<svg width="20" height="15" viewBox="0 0 3 2"><rect width="1" height="2" x="0" fill="#002395"/><rect width="1" height="2" x="1" fill="#fff"/><rect width="1" height="2" x="2" fill="#ED2939"/></svg>'''
+
+    [[languages.fr.menus.main]]
+      name = "Fonctionnalités"
+      pageRef = "/features"
+      weight = 10
+    [[languages.fr.menus.main]]
+      name = "Pourquoi OddEye"
+      pageRef = "/why-oddeye"
+      weight = 20
+    [[languages.fr.menus.main]]
+      name = "Témoignages"
+      pageRef = "/testimonials"
+      weight = 30
+    [[languages.fr.menus.main]]
+      name = "Blog"
+      pageRef = "/blog"
+      weight = 40
+    [[languages.fr.menus.main]]
+      name = "À propos"
+      pageRef = "/about"
+      weight = 50
+
+    [[languages.fr.menus.footer]]
+      name = "Conditions générales"
+      pageRef = "/terms-conditions"
+      weight = 10
+    [[languages.fr.menus.footer]]
+      name = "Politique de confidentialité"
+      pageRef = "/privacy-policy"
+      weight = 20

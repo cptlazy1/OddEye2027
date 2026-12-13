@@ -1,4 +1,5 @@
 {{/* One testimonial card. Called with an entry from data/testimonials.yaml. */}}
+{{ $isFR := eq site.Language.Lang "fr" }}
 {{ $initials := "" }}
 {{ range split .name " " }}{{ $initials = print $initials (substr . 0 1) }}{{ end }}
 <figure class="quote">
@@ -13,7 +14,7 @@
       <strong>{{ .name }}</strong>
       <span>{{ .role }}{{ with .company }}, {{ . }}{{ end }}</span>
       {{ with .linkedin }}
-      <a class="quote__link" href="{{ . }}" rel="noopener">LinkedIn<span class="visually-hidden"> profile of {{ $.name }}</span></a>
+      <a class="quote__link" href="{{ . }}" rel="noopener">LinkedIn<span class="visually-hidden">{{ if $isFR }} profil de {{ $.name }}{{ else }} profile of {{ $.name }}{{ end }}</span></a>
       {{ end }}
     </span>
   </figcaption>

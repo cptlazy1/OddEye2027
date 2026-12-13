@@ -1,0 +1,35 @@
+{{ $currentLang := .Site.Language.Lang }}
+{{ $translations := dict }}
+{{ range .AllTranslations }}
+  {{ $translations = merge $translations (dict .Language.Lang .RelPermalink) }}
+{{ end }}
+
+<details class="lang-switcher">
+  <summary class="lang-switcher__toggle" aria-label="{{ if eq $currentLang "fr" }}Choisir la langue{{ else }}Select language{{ end }}">
+    {{ with .Site.Language.Params.flag }}
+      <span class="lang-flag">{{ . | safeHTML }}</span>
+    {{ end }}
+    <span>{{ .Site.Language.LanguageName | default (upper $currentLang) }}</span>
+    <svg class="lang-caret" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true">
+      <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </summary>
+
+  <ul class="lang-switcher__menu">
+    {{ range hugo.Sites }}
+      {{ $lang := .Language.Lang }}
+      {{ $url := index $translations $lang | default .Home.RelPermalink }}
+      <li>
+        <a href="{{ $url }}"
+           class="lang-item {{ if eq $lang $currentLang }}active{{ end }}"
+           hreflang="{{ $lang }}"
+           {{ if eq $lang $currentLang }}aria-current="true"{{ end }}>
+          {{ with .Language.Params.flag }}
+            <span class="lang-flag">{{ . | safeHTML }}</span>
+          {{ end }}
+          <span>{{ .Language.LanguageName | default (upper $lang) }}</span>
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+</details>
