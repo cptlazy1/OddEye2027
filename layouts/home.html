@@ -5,8 +5,10 @@
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__copy">
-      <p class="eyebrow">{{ $hero.eyebrow }}</p>
-      <h1>{{ $hero.heading_start }} <br><span class="split-underline">{{ $hero.heading_accent }}</span></h1>
+      <div class="hero__logo">
+<!--        <img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="360" height="240">-->
+      </div>
+      <h1>{{ $hero.heading_start }} <span class="color-half">{{ $hero.heading_accent }}</span> {{ $hero.heading_end }} </h1>
       <p class="lead">{{ $hero.lead }}</p>
       <p class="hero__note">{{ $hero.note }}</p>
       <div class="hero__actions">

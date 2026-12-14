@@ -19,7 +19,7 @@ Il n'y a pas de support de premier niveau. Les personnes qui vous répondent son
 
 ## Une équipe senior
 
-OddEye est une équipe d'ingénieurs seniors. Nous décidons et résolvons, au lieu de planifier des réunions comme le ferait une grande structure.
+OddEye est une équipe d'ingénieurs seniors. Nous décidons et résolvons, au lieu de planifier des réunions.
 
 ## Depuis 2006
 

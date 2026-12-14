@@ -19,7 +19,7 @@ There is no first-line helpdesk. The people who answer you are the people who fi
 
 ## A senior team
 
-OddEye is a team of senior engineers. We decide and fix, instead of scheduling meetings like a large team does.
+OddEye is a team of senior engineers. We decide and fix, instead of scheduling meetings.
 
 ## Since 2006
 

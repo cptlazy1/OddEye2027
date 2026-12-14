@@ -3,8 +3,9 @@ title: "Une infrastructure gérée en un battement de cœur"
 
 hero:
   eyebrow: "Infrastructure gérée · depuis 2006"
-  heading_start: "Une infrastructure gérée en un"
-  heading_accent: "battement de cœur."
+  heading_start: "Keep"
+  heading_accent: "IT"
+  heading_end: "Simple"
   lead: "Nous configurons, surveillons et maintenons vos serveurs 24h/24, afin que votre équipe puisse se concentrer sur votre produit. Les coûts restent optimisés, jamais gonflés."
   note: "Sécurisée, évolutive et hautement disponible, sur bare metal, cloud ou hybride."
 

@@ -111,10 +111,25 @@ img { max-width: 100%; height: auto; display: block; }
 .eyes i + i { background: var(--blue); }
 
 /* Half green, half blue underline, like the logo wordmark */
+
 .split-underline {
   background: linear-gradient(90deg, var(--green) 50%, var(--blue) 50%) no-repeat 0 100% / 100% 0.12em;
   padding-bottom: 0.06em;
 }
+
+.color-half {
+  background: linear-gradient(90deg, var(--green) 50%, var(--blue) 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.color-half::before,
+.color-half::after {
+  content: none; /* removes the line if it's drawn with a pseudo-element */
+}
+
+
 
 .wordmark { font-weight: 600; font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1; }
 .wordmark__odd { color: var(--green); }
