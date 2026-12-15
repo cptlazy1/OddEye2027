@@ -7,6 +7,7 @@
 - name: Vahram Martirosyan
   role: CEO & Founder
   company: Zangi
+  avatar: "images/testimonials/vahram-martirosyan.jpg"
   linkedin: https://www.linkedin.com/in/vahram-martirosyan-a4a2b821/
   quote: |
     I recommend them without hesitation.
@@ -15,6 +16,7 @@
 - name: Lasse Schou Holbøll
   role: Founder
   company: Mouseflow
+  avatar: "images/testimonials/lasse-schou-holboll.jpg"
   linkedin: https://www.linkedin.com/in/lschou/
   quote: |
     I wouldn't hesitate for a second to work with OddEye again—or recommend them to anyone.
@@ -23,6 +25,7 @@
 - name: Eitan Vesely
   role: Co-Founder & CEO
   company: Presenso
+  avatar: "images/testimonials/eitan-vesely.jpg"
   linkedin: https://www.linkedin.com/in/eitan-vesely/
   quote: |
     They have my highest recommendation.
@@ -31,6 +34,7 @@
 - name: Lior Kesos
   role: CTO
   company: Hossted
+  avatar: "images/testimonials/lior-kesos.jpg"
   linkedin: https://www.linkedin.com/in/liorkesos/
   quote: |
     I highly recommend Ara Sadoyan for his exceptional consulting and diagnostic expertise across Apache Cassandra, Hadoop, Elasticsearch, Linux and Big-Data environments.
@@ -40,6 +44,7 @@
 - name: Richard Copeland
   role: CEO
   company: Leaseweb USA, Inc.
+  avatar: "images/testimonials/richard-copeland.png"
   linkedin: https://www.linkedin.com/in/richardcopeland/
   quote: |
     I highly recommend OddEye as an exceptionally reliable partner and a team of deeply knowledgeable tech experts.
@@ -49,6 +54,7 @@
 - name: Lea Ghobril
   role: Senior Sales Manager
   company: Leaseweb
+  avatar: "images/testimonials/leaseweb.webp"
   linkedin: https://www.linkedin.com/in/lea-ghobril-8939a5aa/
   quote: |
     It is a pleasure to recommend OddEye, a truly dependable partner backed by a team of brilliant technical minds.

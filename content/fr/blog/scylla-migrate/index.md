@@ -1,5 +1,5 @@
 ---
-title: "Greffe de cerveau sur ScyllaDB"
+title: "Transplantation cérébrale de ScyllaDB"
 subtitle: "Migration non standard d'un cluster ScyllaDB"
 description: "Migrer un cluster ScyllaDB lorsque les outils de réplication traditionnels sont hors jeu"
 date: 2026-11-20
