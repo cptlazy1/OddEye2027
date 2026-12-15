@@ -9,13 +9,16 @@
 <!--        <img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="360" height="240">-->
       </div>
       <h1>{{ $hero.heading_start }} <span class="color-half">{{ $hero.heading_accent }}</span> {{ $hero.heading_end }} </h1>
+<!--      <h1><span class="split-underline">{{ $hero.heading_start }} <span class="color-half">{{ $hero.heading_accent }}</span> {{ $hero.heading_end }}</span></h1>-->
       <p class="lead">{{ $hero.lead }}</p>
       <p class="hero__note">{{ $hero.note }}</p>
+
       <div class="hero__actions">
         <a class="btn" href="{{ "contact/" | relLangURL }}">{{ if $isFR }}Contactez-nous{{ else }}Talk to us{{ end }}</a>
         <a class="btn btn--ghost" href="{{ "why-oddeye/" | relLangURL }}">{{ if $isFR }}12 raisons{{ else }}12 Reasons{{ end }}</a>
         <a class="btn btn--ghost" href="#services">{{ if $isFR }}Découvrir nos services{{ else }}See what we manage{{ end }}</a>
       </div>
+
     </div>
 
     <div class="monitor" aria-hidden="true">
@@ -71,7 +74,7 @@
     <header class="section__head">
       <p class="eyebrow">{{ if $isFR }}Pourquoi OddEye{{ else }}Why OddEye{{ end }}</p>
       <h2>{{ if $isFR }}Tous les avantages de votre propre infrastructure, sans avoir à l'exploiter vous-même{{ else }}All the benefits of your own infrastructure, without running it yourself{{ end }}</h2>
-      <p class="lead">{{ if $isFR }}Une petite équipe senior qui décide et agit, plutôt qu'une grande structure qui planifie des réunions.{{ else }}A small senior team that decides and fixes, instead of a large team that schedules meetings.{{ end }}</p>
+      <p class="lead">{{ if $isFR }}Une équipe expérimentée qui prend des décisions et fait avancer les choses, plutôt que d'enchaîner les réunions.{{ else }}A senior team that decides and fixes, instead of scheduling meetings.{{ end }}</p>
     </header>
     <div class="reasons">
       {{ range .Params.reasons }}

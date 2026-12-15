@@ -1,12 +1,19 @@
 # Site configuration. Most things you will want to change live in [params].
 
-baseURL = "https://www.oddeye.co/"
+baseURL = "https://oddeye.co/"
 locale = "en"
 title = "OddEye"
 disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
 enableGitInfo = true
 defaultContentLanguage = 'en'
+
+
+[sitemap]
+  filename = "sitemap.xml"
+  changefreq = "weekly"
+  priority = 0.5
+
 
 [params]
   tagline = "Managed infrastructure in a heartbeat"
