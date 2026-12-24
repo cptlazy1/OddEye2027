@@ -1,5 +1,5 @@
 ---
-title: "Une infrastructure gérée en un battement de cœur"
+title: "Keep IT Simple"
 
 hero:
   eyebrow: "Infrastructure gérée · depuis 2006"

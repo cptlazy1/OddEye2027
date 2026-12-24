@@ -1,5 +1,5 @@
 ---
-title: "Managed infrastructure in a heartbeat"
+title: "Keep IT Simple"
 
 hero:
   eyebrow: "Managed infrastructure · since 2006"

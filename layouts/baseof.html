@@ -3,20 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   {{ $title := printf "%s · %s" .Title site.Title }}
   {{ if .IsHome }}{{ $title = printf "%s · %s" site.Title site.Params.tagline }}{{ end }}
-  {{ $description := .Description | default site.Params.description }}
+  {{ $title = $title | plainify | strings.TrimSpace }}
+
+  {{ $description := .Description | default .Summary | default site.Params.description | plainify | strings.TrimSpace }}
+
+  {{ $ogType := "website" }}
+  {{ if and (not .IsHome) (eq .Kind "page") }}{{ $ogType = "article" }}{{ end }}
+
+  {{ $ogImage := "" }}
+  {{ $ogWidth := 0 }}
+  {{ $ogHeight := 0 }}
+  {{ $ogAlt := printf "%s preview image" site.Title }}
+  {{ with .Params.ogImageAlt }}{{ $ogAlt = . | plainify | strings.TrimSpace }}{{ end }}
+
+  {{ with .Params.ogImage }}
+    {{ with $.Resources.GetMatch . }}
+      {{ $img := .Fill "1200x630 Center jpg q85" }}
+      {{ $ogImage = $img.Permalink }}
+      {{ $ogWidth = $img.Width }}
+      {{ $ogHeight = $img.Height }}
+    {{ else }}
+      {{ $ogImage = . | absURL }}
+    {{ end }}
+  {{ end }}
+
+  {{ if not $ogImage }}
+    {{ with .Resources.GetMatch "*share*" }}
+      {{ $img := .Fill "1200x630 Center jpg q85" }}
+      {{ $ogImage = $img.Permalink }}
+      {{ $ogWidth = $img.Width }}
+      {{ $ogHeight = $img.Height }}
+    {{ end }}
+  {{ end }}
+
+  {{ if not $ogImage }}
+    {{ $coverPath := .Params.cover.image | default .Params.image }}
+    {{ with $coverPath }}
+      {{ with $.Resources.GetMatch . }}
+        {{ $img := .Fill "1200x630 Center jpg q85" }}
+        {{ $ogImage = $img.Permalink }}
+        {{ $ogWidth = $img.Width }}
+        {{ $ogHeight = $img.Height }}
+      {{ else }}
+        {{ $ogImage = . | absURL }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
+  {{ if not $ogImage }}
+    {{ $ogImage = "images/odd.jpg" | absURL }}
+    {{ $ogWidth = 1200 }}
+    {{ $ogHeight = 630 }}
+  {{ end }}
+
+  {{ $locale := replace site.Language.Locale "-" "_" }}
+
   <title>{{ $title }}</title>
   <meta name="description" content="{{ $description }}">
-  {{/* Open Graph tags: the preview shown when a link is shared, for example on LinkedIn. */}}
+
+  <meta property="og:locale" content="{{ $locale }}">
   <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:type" content="{{ $ogType }}">
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ $description }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="{{ "images/share.png" | absURL }}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="{{ $ogImage }}">
+  <meta property="og:image:alt" content="{{ $ogAlt }}">
+  {{ if and (gt $ogWidth 0) (gt $ogHeight 0) }}
+    <meta property="og:image:width" content="{{ $ogWidth }}">
+    <meta property="og:image:height" content="{{ $ogHeight }}">
+  {{ end }}
+  {{ if and (eq $ogType "article") (not .Date.IsZero) }}
+    <meta property="article:published_time" content="{{ .Date.UTC.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{ end }}
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $title }}">
+  <meta name="twitter:description" content="{{ $description }}">
+  <meta name="twitter:image" content="{{ $ogImage }}">
+  <meta name="twitter:image:alt" content="{{ $ogAlt }}">
+  {{ with site.Params.twitter }}
+    <meta name="twitter:site" content="{{ . }}">
+  {{ end }}
+
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}">
@@ -26,6 +98,7 @@
   {{ with resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}">
   {{ end }}
+  {{ block "head" . }}{{ end }}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
